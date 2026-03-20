@@ -1,0 +1,5 @@
+{
+  "name": "SkillForge AI",
+  "description": "An adaptive learning platform that analyzes candidate data, extracts skills, performs gap analysis, and generates personalized learning roadmaps.",
+  "requestFramePermissions": []
+}
